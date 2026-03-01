@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>coffeSytem</RootNamespace>
+    <AssemblyName>coffeSytem</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="cafeDataSet7.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>cafeDataSet7.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="cafeDataSet8.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>cafeDataSet8.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DL\CashierDL.cs" />
+    <Compile Include="DL\ReportDL.cs" />
+    <Compile Include="Role.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Role.Designer.cs">
+      <DependentUpon>Role.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Add Cashier.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\Add Cashier.Designer.cs">
+      <DependentUpon>Add Cashier.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BL\DrinkItem.cs" />
+    <Compile Include="BL\FoodItem.cs" />
+    <Compile Include="BL\Item.cs" />
+    <Compile Include="cafeDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>cafeDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="cafeDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>cafeDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="cafeDataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>cafeDataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="cafeDataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>cafeDataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="cafeDataSet4.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>cafeDataSet4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="cafeDataSet5.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>cafeDataSet5.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="cafeDataSet6.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>cafeDataSet6.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DL\ItemDL.cs" />
+    <Compile Include="DL\OrderDL.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="UI\AddItem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\AddItem.Designer.cs">
+      <DependentUpon>AddItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\AdminForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\AdminForm.Designer.cs">
+      <DependentUpon>AdminForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\CashierForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\CashierForm.Designer.cs">
+      <DependentUpon>CashierForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\inventory.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\inventory.Designer.cs">
+      <DependentUpon>inventory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\LoginPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\LoginPage.Designer.cs">
+      <DependentUpon>LoginPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\PlaceOrder.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\PlaceOrder.Designer.cs">
+      <DependentUpon>PlaceOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Reports.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\Reports.Designer.cs">
+      <DependentUpon>Reports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\RoleForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\RoleForm.Designer.cs">
+      <DependentUpon>RoleForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\UpdateForm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\UpdateForm.Designer.cs">
+      <DependentUpon>UpdateForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\ViewCashier.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\ViewCashier.Designer.cs">
+      <DependentUpon>ViewCashier.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="cafeDataSet.xsc">
+      <DependentUpon>cafeDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="cafeDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>cafeDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="cafeDataSet.xss">
+      <DependentUpon>cafeDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="cafeDataSet1.xsc">
+      <DependentUpon>cafeDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="cafeDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>cafeDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="cafeDataSet1.xss">
+      <DependentUpon>cafeDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="cafeDataSet2.xsc">
+      <DependentUpon>cafeDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="cafeDataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>cafeDataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="cafeDataSet2.xss">
+      <DependentUpon>cafeDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="cafeDataSet3.xsc">
+      <DependentUpon>cafeDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="cafeDataSet3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>cafeDataSet3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="cafeDataSet3.xss">
+      <DependentUpon>cafeDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="cafeDataSet4.xsc">
+      <DependentUpon>cafeDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="cafeDataSet4.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>cafeDataSet4.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="cafeDataSet4.xss">
+      <DependentUpon>cafeDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="cafeDataSet5.xsc">
+      <DependentUpon>cafeDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="cafeDataSet5.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>cafeDataSet5.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="cafeDataSet5.xss">
+      <DependentUpon>cafeDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="cafeDataSet6.xsc">
+      <DependentUpon>cafeDataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="cafeDataSet6.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>cafeDataSet6.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="cafeDataSet6.xss">
+      <DependentUpon>cafeDataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="cafeDataSet7.xsc">
+      <DependentUpon>cafeDataSet7.xsd</DependentUpon>
+    </None>
+    <None Include="cafeDataSet7.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>cafeDataSet7.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="cafeDataSet7.xss">
+      <DependentUpon>cafeDataSet7.xsd</DependentUpon>
+    </None>
+    <None Include="cafeDataSet8.xsc">
+      <DependentUpon>cafeDataSet8.xsd</DependentUpon>
+    </None>
+    <None Include="cafeDataSet8.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>cafeDataSet8.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="cafeDataSet8.xss">
+      <DependentUpon>cafeDataSet8.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Role.resx">
+      <DependentUpon>Role.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Add Cashier.resx">
+      <DependentUpon>Add Cashier.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\AddItem.resx">
+      <DependentUpon>AddItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\AdminForm.resx">
+      <DependentUpon>AdminForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\CashierForm.resx">
+      <DependentUpon>CashierForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\inventory.resx">
+      <DependentUpon>inventory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\LoginPage.resx">
+      <DependentUpon>LoginPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\PlaceOrder.resx">
+      <DependentUpon>PlaceOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Reports.resx">
+      <DependentUpon>Reports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\RoleForm.resx">
+      <DependentUpon>RoleForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\UpdateForm.resx">
+      <DependentUpon>UpdateForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\ViewCashier.resx">
+      <DependentUpon>ViewCashier.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

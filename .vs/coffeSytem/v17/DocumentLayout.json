@@ -1,0 +1,753 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\haider school system project\\6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|d:\\haider school system project\\6\\coffesytem\\ui\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|d:\\haider school system project\\6\\coffesytem\\ui\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|d:\\haider school system project\\6\\coffesytem\\ui\\updateform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\updateform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|d:\\haider school system project\\6\\coffesytem\\ui\\viewcashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\viewcashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|d:\\haider school system project\\6\\coffesytem\\ui\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\ui\\placeorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\placeorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\ui\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\ui\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\ui\\additem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\additem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\ui\\add cashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\add cashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\ui\\cashierform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\cashierform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|d:\\haider school system project\\6\\coffesytem\\ui\\roleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\roleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|d:\\haider school system project\\6\\coffesytem\\ui\\roleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\roleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|d:\\haider school system project\\6\\coffesytem\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|d:\\haider school system project\\6\\coffesytem\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\ui\\cashierform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\cashierform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\ui\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|d:\\haider school system project\\6\\coffesytem\\ui\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|d:\\haider school system project\\6\\coffesytem\\dl\\reportdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\dl\\reportdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|d:\\haider school system project\\6\\coffesytem\\dl\\cashierdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\dl\\cashierdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\ui\\additem.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\additem.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\dl\\orderdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\dl\\orderdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\ui\\add cashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\add cashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\bl\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\bl\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|d:\\haider school system project\\6\\coffesytem\\bl\\fooditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\bl\\fooditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\dl\\itemdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\dl\\itemdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|d:\\haider school system project\\6\\coffesytem\\bl\\drinkitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\bl\\drinkitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\ui\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|d:\\haider school system project\\6\\coffesytem\\ui\\updateform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\updateform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|d:\\haider school system project\\6\\coffesytem\\ui\\viewcashier.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\viewcashier.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|d:\\haider school system project\\6\\coffesytem\\ui\\viewcashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\viewcashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|d:\\haider school system project\\6\\coffesytem\\ui\\updateform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\updateform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\ui\\placeorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\placeorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\ui\\add cashier.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\add cashier.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\ui\\additem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\additem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\ui\\inventory.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\inventory.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\haider school system project\\6\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\ui\\adminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\adminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\ui\\placeorder.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\placeorder.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|D:\\haider school system project\\6\\coffesytem\\ui\\cashierform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CC8017-1360-4FD9-BC07-E7BFCE1A580D}|coffeSytem\\coffeSytem.csproj|solutionrelative:coffesytem\\ui\\cashierform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\haider school system project\\coffeSytem\\coffeSytem\\BL\\ItemBL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginPage.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\LoginPage.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\LoginPage.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\LoginPage.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\LoginPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T12:23:17.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginPage.cs [Design]",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\LoginPage.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\LoginPage.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\LoginPage.cs [Design]",
+              "RelativeToolTip": "coffeSytem\\UI\\LoginPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T12:18:41.077Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Reports.cs [Design]",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\Reports.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\Reports.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\Reports.cs [Design]",
+              "RelativeToolTip": "coffeSytem\\UI\\Reports.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T10:27:53.066Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ViewCashier.cs [Design]",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\ViewCashier.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\ViewCashier.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\ViewCashier.cs [Design]",
+              "RelativeToolTip": "coffeSytem\\UI\\ViewCashier.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T05:05:26.208Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UpdateForm.cs [Design]",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\UpdateForm.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\UpdateForm.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\UpdateForm.cs [Design]",
+              "RelativeToolTip": "coffeSytem\\UI\\UpdateForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T05:24:37.492Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminForm.cs [Design]",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\AdminForm.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\AdminForm.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\AdminForm.cs [Design]",
+              "RelativeToolTip": "coffeSytem\\UI\\AdminForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T13:19:02.569Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "inventory.cs [Design]",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\inventory.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\inventory.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\inventory.cs [Design]",
+              "RelativeToolTip": "coffeSytem\\UI\\inventory.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T04:12:41.167Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlaceOrder.cs [Design]",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\PlaceOrder.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\PlaceOrder.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\PlaceOrder.cs [Design]",
+              "RelativeToolTip": "coffeSytem\\UI\\PlaceOrder.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T14:09:15.962Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddItem.cs [Design]",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\AddItem.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\AddItem.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\AddItem.cs [Design]",
+              "RelativeToolTip": "coffeSytem\\UI\\AddItem.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T13:28:34.86Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Add Cashier.cs [Design]",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\Add Cashier.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\Add Cashier.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\Add Cashier.cs [Design]",
+              "RelativeToolTip": "coffeSytem\\UI\\Add Cashier.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T22:13:47.736Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CashierForm.cs [Design]",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\CashierForm.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\CashierForm.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\CashierForm.cs [Design]",
+              "RelativeToolTip": "coffeSytem\\UI\\CashierForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T13:23:15.565Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RoleForm.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\RoleForm.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\RoleForm.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\RoleForm.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\RoleForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T12:05:39.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RoleForm.cs [Design]",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\RoleForm.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\RoleForm.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\RoleForm.cs [Design]",
+              "RelativeToolTip": "coffeSytem\\UI\\RoleForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T11:54:12.578Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Role.cs [Design]",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\Role.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\Role.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\Role.cs [Design]",
+              "RelativeToolTip": "coffeSytem\\Role.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T11:51:16.65Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\Role.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\Role.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\Role.cs",
+              "RelativeToolTip": "coffeSytem\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T11:52:11.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminForm.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\AdminForm.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\AdminForm.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\AdminForm.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\AdminForm.cs",
+              "ViewState": "AgIAAFAAAAAAWGZmZmYXwJcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T13:21:03.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CashierForm.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\CashierForm.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\CashierForm.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\CashierForm.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\CashierForm.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T13:25:26.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Reports.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\Reports.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\Reports.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\Reports.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\Reports.cs",
+              "ViewState": "AgIAAAIAAACQMDMzMzMbwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T10:29:52.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrderDL.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\DL\\OrderDL.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\DL\\OrderDL.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\DL\\OrderDL.cs",
+              "RelativeToolTip": "coffeSytem\\DL\\OrderDL.cs",
+              "ViewState": "AgIAADIAAACAMDMzMxMwwEoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T16:32:34.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CashierDL.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\DL\\CashierDL.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\DL\\CashierDL.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\DL\\CashierDL.cs",
+              "RelativeToolTip": "coffeSytem\\DL\\CashierDL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T05:34:15.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ReportDL.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\DL\\ReportDL.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\DL\\ReportDL.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\DL\\ReportDL.cs",
+              "RelativeToolTip": "coffeSytem\\DL\\ReportDL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T10:59:38.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AddItem.Designer.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\AddItem.Designer.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\AddItem.Designer.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\AddItem.Designer.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\AddItem.Designer.cs",
+              "ViewState": "AgIAANoAAAAAAAAAAAAUwPIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T13:29:16.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Item.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\BL\\Item.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\BL\\Item.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\BL\\Item.cs",
+              "RelativeToolTip": "coffeSytem\\BL\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T11:08:43.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FoodItem.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\BL\\FoodItem.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\BL\\FoodItem.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\BL\\FoodItem.cs",
+              "RelativeToolTip": "coffeSytem\\BL\\FoodItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T07:05:22.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ItemDL.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\DL\\ItemDL.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\DL\\ItemDL.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\DL\\ItemDL.cs",
+              "RelativeToolTip": "coffeSytem\\DL\\ItemDL.cs",
+              "ViewState": "AgIAAK8AAAAAmZmZmZkjwMQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T18:25:05.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Add Cashier.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\Add Cashier.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\Add Cashier.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\Add Cashier.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\Add Cashier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T04:16:44.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DrinkItem.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\BL\\DrinkItem.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\BL\\DrinkItem.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\BL\\DrinkItem.cs",
+              "RelativeToolTip": "coffeSytem\\BL\\DrinkItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T07:05:20.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "inventory.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\inventory.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\inventory.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\inventory.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\inventory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T04:54:02.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UpdateForm.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\UpdateForm.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\UpdateForm.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\UpdateForm.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\UpdateForm.cs",
+              "ViewState": "AgIAAJsAAAAQm5mZmXkwwEIAAACUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T05:25:47.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ViewCashier.Designer.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\ViewCashier.Designer.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\ViewCashier.Designer.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\ViewCashier.Designer.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\ViewCashier.Designer.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAArwKsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T07:01:44.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ViewCashier.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\ViewCashier.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\ViewCashier.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\ViewCashier.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\ViewCashier.cs",
+              "ViewState": "AgIAAAMAAAA4MzMzMzMXwCsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T05:22:01.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UpdateForm.Designer.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\UpdateForm.Designer.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\UpdateForm.Designer.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\UpdateForm.Designer.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\UpdateForm.Designer.cs",
+              "ViewState": "AgIAAL0AAAAA//////8AwOwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T05:49:31.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\App.config",
+              "RelativeDocumentMoniker": "coffeSytem\\App.config",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\App.config",
+              "RelativeToolTip": "coffeSytem\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-10T13:51:16.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PlaceOrder.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\PlaceOrder.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\PlaceOrder.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\PlaceOrder.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\PlaceOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T17:18:50.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Add Cashier.Designer.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\Add Cashier.Designer.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\Add Cashier.Designer.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\Add Cashier.Designer.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\Add Cashier.Designer.cs",
+              "ViewState": "AgIAAKMAAABoZmZmZmYUwLcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T04:14:25.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AddItem.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\AddItem.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\AddItem.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\AddItem.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\AddItem.cs",
+              "ViewState": "AgIAAFoAAAAAfmZmZmYSwHgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T13:29:07.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\Program.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\Program.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\Program.cs",
+              "RelativeToolTip": "coffeSytem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T13:18:01.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ItemBL.cs",
+              "DocumentMoniker": "D:\\haider school system project\\coffeSytem\\coffeSytem\\BL\\ItemBL.cs",
+              "RelativeDocumentMoniker": "..\\coffeSytem\\coffeSytem\\BL\\ItemBL.cs",
+              "ToolTip": "D:\\haider school system project\\coffeSytem\\coffeSytem\\BL\\ItemBL.cs",
+              "RelativeToolTip": "..\\coffeSytem\\coffeSytem\\BL\\ItemBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T18:24:50.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "inventory.Designer.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\inventory.Designer.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\inventory.Designer.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\inventory.Designer.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\inventory.Designer.cs",
+              "ViewState": "AgIAAN0AAAAAAAAAAAAiwAQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T04:16:37.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "SQLQuery1.sql",
+              "DocumentMoniker": "D:\\haider school system project\\6\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": "SQLQuery1.sql",
+              "ToolTip": "D:\\haider school system project\\6\\SQLQuery1.sql",
+              "RelativeToolTip": "SQLQuery1.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-05-11T03:43:11.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AdminForm.Designer.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\AdminForm.Designer.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\AdminForm.Designer.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\AdminForm.Designer.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\AdminForm.Designer.cs",
+              "ViewState": "AgIAAPMAAAAAAAAAAADgvx0BAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T13:19:34.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PlaceOrder.Designer.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\PlaceOrder.Designer.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\PlaceOrder.Designer.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\PlaceOrder.Designer.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\PlaceOrder.Designer.cs",
+              "ViewState": "AgIAAGQAAABAMzMzM3MjwPsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T17:02:07.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CashierForm.Designer.cs",
+              "DocumentMoniker": "D:\\haider school system project\\6\\coffeSytem\\UI\\CashierForm.Designer.cs",
+              "RelativeDocumentMoniker": "coffeSytem\\UI\\CashierForm.Designer.cs",
+              "ToolTip": "D:\\haider school system project\\6\\coffeSytem\\UI\\CashierForm.Designer.cs",
+              "RelativeToolTip": "coffeSytem\\UI\\CashierForm.Designer.cs",
+              "ViewState": "AgIAACcAAACAy8zMzMwpwIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T13:23:26.725Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
